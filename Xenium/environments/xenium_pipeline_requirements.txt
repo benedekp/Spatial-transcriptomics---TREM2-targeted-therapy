@@ -1,0 +1,180 @@
+affine==2.4.0
+aiohttp==3.8.1
+aiosignal==1.2.0
+alphashape==1.3.1
+anndata==0.8.0
+annoy==1.17.3
+asciitree==0.3.3
+async-timeout==4.0.2
+asynctest==0.13.0
+attrs==22.1.0
+backcall @ file:///home/conda/feedstock_root/build_artifacts/backcall_1592338393461/work
+backports.functools-lru-cache @ file:///home/conda/feedstock_root/build_artifacts/backports.functools_lru_cache_1702571698061/work
+beautifulsoup4==4.12.2
+bio==1.5.9
+biopython==1.81
+biothings-client==0.3.0
+bleach==6.0.0
+bokeh==2.4.3
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1725278078093/work/certifi
+charset-normalizer==2.1.0
+click==8.1.5
+click-log==0.4.0
+click-plugins==1.1.1
+cligj==0.7.2
+cloudpickle==2.1.0
+colorcet==3.0.1
+comm==0.1.4
+contextily==1.3.0
+cycler==0.11.0
+Cython==3.0.2
+dask==2022.2.0
+dask-image==2021.12.0
+debugpy @ file:///home/conda/feedstock_root/build_artifacts/debugpy_1660619049122/work
+decorator @ file:///home/conda/feedstock_root/build_artifacts/decorator_1641555617451/work
+descartes==1.1.0
+docrep==0.3.2
+doubletdetection==4.2
+entrypoints @ file:///home/conda/feedstock_root/build_artifacts/entrypoints_1643888246732/work
+et-xmlfile==1.1.0
+exceptiongroup==1.1.2
+fasteners==0.17.3
+fiona==1.9.5
+fonttools==4.34.4
+frozenlist==1.3.0
+fsspec==2022.7.1
+geographiclib==2.0
+geopandas==0.10.2
+geopy==2.4.0
+gprofiler-official==1.0.0
+h11==0.14.0
+h5py==3.7.0
+hilearn==0.2.2
+hnswlib==0.7.0
+holoviews==1.16.2
+idna==3.3
+igraph==0.9.11
+imagecodecs==2021.11.20
+imageio==2.21.0
+importlib-metadata==4.12.0
+inflect==6.0.0
+ipykernel @ file:///home/conda/feedstock_root/build_artifacts/ipykernel_1666723258080/work
+ipython==7.34.0
+ipywidgets==8.1.1
+jedi @ file:///home/conda/feedstock_root/build_artifacts/jedi_1696326070614/work
+Jinja2==3.1.2
+joblib==1.1.0
+jupyter_client @ file:///home/conda/feedstock_root/build_artifacts/jupyter_client_1673615989977/work
+jupyter_core @ file:///home/conda/feedstock_root/build_artifacts/jupyter_core_1658332345782/work
+jupyterlab-widgets==3.0.9
+kiwisolver==1.4.4
+leidenalg==0.8.10
+libpysal==4.7.0
+llvmlite==0.39.0
+locket==1.0.0
+louvain==0.7.2
+Markdown==3.4.3
+MarkupSafe==2.1.3
+matplotlib==3.5.2
+matplotlib-inline @ file:///home/conda/feedstock_root/build_artifacts/matplotlib-inline_1713250518406/work
+matplotlib-scalebar==0.8.1
+matplotlib-venn==0.11.9
+mercantile==1.2.1
+multidict==6.0.2
+my-module==1.2.0
+mygene==3.2.2
+NaiveDE==1.2.0
+natsort==8.1.0
+nest_asyncio @ file:///home/conda/feedstock_root/build_artifacts/nest-asyncio_1705850609492/work
+networkx==2.6.3
+numba==0.56.0
+numcodecs==0.10.1
+numpy==1.21.6
+omnipath==1.0.5
+openpyxl==3.1.2
+outcome==1.2.0
+packaging @ file:///home/conda/feedstock_root/build_artifacts/packaging_1696202382185/work
+pandas==1.3.5
+panel==0.14.4
+param==1.13.0
+parc==0.33
+parmap==1.6.0
+parso @ file:///home/conda/feedstock_root/build_artifacts/parso_1712320355065/work
+partd==1.2.0
+patsy==0.5.2
+pexpect @ file:///home/conda/feedstock_root/build_artifacts/pexpect_1706113125309/work
+PhenoGraph==1.5.7
+pickleshare @ file:///home/conda/feedstock_root/build_artifacts/pickleshare_1602536217715/work
+Pillow==9.2.0
+PIMS==0.6.1
+platformdirs==3.9.1
+pooch==1.7.0
+prompt_toolkit @ file:///home/conda/feedstock_root/build_artifacts/prompt-toolkit_1727341649933/work
+psutil @ file:///home/conda/feedstock_root/build_artifacts/psutil_1666155398032/work
+ptyprocess @ file:///home/conda/feedstock_root/build_artifacts/ptyprocess_1609419310487/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl
+pyarrow==12.0.1
+pybind11==2.10.4
+pyct==0.5.0
+pydantic==1.9.1
+Pygments @ file:///home/conda/feedstock_root/build_artifacts/pygments_1700607939962/work
+pynndescent==0.5.7
+pyparsing==3.0.9
+pyproj==3.2.1
+PySocks==1.7.1
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/python-dateutil_1709299778482/work
+pytz==2022.1
+pyviz-comms==2.3.2
+PyWavelets==1.3.0
+PyYAML==6.0
+pyzmq @ file:///home/conda/feedstock_root/build_artifacts/pyzmq_1663830492333/work
+rasterio==1.2.10
+requests==2.28.1
+Rtree==1.0.1
+scanpy==1.9.1
+scikit-image==0.19.3
+scikit-learn==1.0.2
+scipy==1.7.3
+scrublet==0.2.3
+seaborn==0.11.2
+selenium==4.10.0
+session-info==1.0.0
+shapely==2.0.1
+six @ file:///home/conda/feedstock_root/build_artifacts/six_1620240208055/work
+slicerator==1.1.0
+sniffio==1.3.0
+snuggs==1.4.7
+sortedcontainers==2.4.0
+soupsieve==2.4.1
+SpatialDE==1.1.3
+SpatialDM==0.1.0
+squidpy==1.2.2
+statsmodels==0.13.2
+stdlib-list==0.8.0
+texttable==1.6.4
+threadpoolctl==3.1.0
+tifffile==2021.11.2
+toolz==0.12.0
+tornado @ file:///home/conda/feedstock_root/build_artifacts/tornado_1656937818679/work
+tqdm==4.64.0
+traitlets @ file:///home/conda/feedstock_root/build_artifacts/traitlets_1675110562325/work
+trimesh==4.0.0
+trio==0.22.2
+trio-websocket==0.10.3
+typing==3.7.4.3
+typing_extensions==4.7.1
+umap-learn==0.5.3
+urllib3==1.26.11
+validators==0.20.0
+vg==2.0.0
+wcwidth @ file:///home/conda/feedstock_root/build_artifacts/wcwidth_1699959196938/work
+webencodings==0.5.1
+widgetsnbextension==4.0.9
+wrapt==1.14.1
+wsproto==1.2.0
+xarray==0.20.2
+-e git+https://github.com/Moldia/Xenium_benchmarking.git@1908b7f1f7ccbb69b8bd4eea007eb3db2e0c06b5#egg=xb
+xenium-benchmarking==0.1.0
+xyzservices==2023.2.0
+yarl==1.7.2
+zarr==2.12.0
+zipp==3.8.1

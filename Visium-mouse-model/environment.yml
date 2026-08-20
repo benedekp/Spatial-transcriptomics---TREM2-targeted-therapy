@@ -1,0 +1,66 @@
+# Reproducible environment for Visium TREM2 chronic study
+#
+# Based on SpatialData_3.0 (the environment used for all notebooks)
+#
+# Create:   conda env create -f environment.yml
+# Activate: conda activate spatialdata_3.0
+# Kernel:   python -m ipykernel install --user --name spatialdata_3.0 --display-name "SpatialData_3.0"
+
+name: spatialdata_3.0
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  # --- Core ---
+  - python=3.12
+  - pip
+
+  # --- Build tools ---
+  - setuptools<78
+
+  # --- C libraries ---
+  - libstdcxx-ng>=12
+  - libgcc-ng>=12
+
+  # --- Clustering-critical (pinned for reproducibility) ---
+  - numpy=2.1
+  - leidenalg=0.10.2
+  - python-igraph=0.11.8
+
+  # --- Scientific stack ---
+  - scipy>=1.15
+  - pandas>=2.2
+  - scikit-learn>=1.6
+  - scikit-image
+  - matplotlib-base>=3.10
+  - seaborn>=0.13
+  - h5py
+  - statsmodels
+  - networkx>=3.4
+  - joblib
+
+  # --- Batch correction ---
+  - harmonypy
+
+  # --- Jupyter ---
+  - ipykernel
+
+  # --- pip-only packages ---
+  - pip:
+      # Single-cell core (pinned)
+      - scanpy==1.11.0
+      - anndata>=0.11.3
+
+      # DEG analysis
+      - pydeseq2
+
+      # GSEA
+      - gseapy>=1.1.0
+
+      # Downstream
+      - adjustText
+      - matplotlib-venn
+
+      # IO
+      - natsort
