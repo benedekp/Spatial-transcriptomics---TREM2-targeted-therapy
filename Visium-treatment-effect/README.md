@@ -29,9 +29,9 @@ Visium-treatment-effect/
 | Notebook | Description | Figures |
 |---|---|---|
 | 01 | QC filtering, normalization, Leiden clustering (14 clusters → 9 regions) | Fig 3c; ExtData 3a |
-| 02 | Batch assessment (permutation test, kBET), pseudobulk DESeq2 DEG | Fig 3b, 3d; ExtData 3b, 3c, 3d, 3f |
-| 03 | GSEA preranked (GO Biological Process 2023), all-region and per-region | ExtData 3e |
-| 04 | Cell2location deconvolution (PS2APP scRNA-seq reference, GSE181786) | Fig 3e; ExtData 3g, 4 |
+| 02 | Batch assessment (permutation test, kBET), pseudobulk DESeq2 DEG | Fig 3b, 3d; ExtData 3b, 3c, 3e |
+| 03 | GSEA preranked (GO Biological Process 2023), all-region and per-region | ExtData 3d |
+| 04 | Cell2location deconvolution (PS2APP scRNA-seq reference, GSE181786) | Fig 3e; ExtData 3f, 4 |
 | 05 | VisiumHD-derived upregulated signature scoring, effect size analysis | Fig 4h; ExtData 6 |
 
 ## External data dependencies
