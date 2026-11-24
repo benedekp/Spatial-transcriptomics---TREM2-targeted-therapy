@@ -4,7 +4,14 @@
 # Large IF images (deposit on Zenodo)
 VisiumHD/Data/IF_fullres/
 
+# GEO submission working files (temporary)
+GEO/
+
 # Jupyter checkpoints
 .ipynb_checkpoints/
 */.ipynb_checkpoints/
 */*/.ipynb_checkpoints/
+
+# Local Claude Code guidance (not part of the publication)
+CLAUDE.md
+.claude/
