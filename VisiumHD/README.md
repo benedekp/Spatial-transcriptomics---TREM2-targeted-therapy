@@ -31,14 +31,19 @@ Notebooks are numbered sequentially. Each notebook reads outputs from previous s
 | `01_generate_spatialdata` | Load Space Ranger + IF images into SpatialData zarr | SpatialData_3.0 | — |
 | `02_plaque_segmentation` | Amyloid plaque detection via random walker | SpatialData_3.0 | Fig 4a |
 | `03_plaque_binning` | Aggregate 2 µm bins within 15 µm-expanded plaque regions | sopa_pynb | — |
-| `04_plaque_DEG` | Leiden clustering of plaque niches, Wilcoxon DEG, plaque area LME | SpatialData_3.0 | Fig 4b–d, ExtData 5a–c |
-| `05_pseudobulk` | Pseudobulk DESeq2 (treated vs control per niche) | SpatialData_3.0 | Fig 4f, ExtData 5f |
-| `06_plaque_GSEA` | GSEA prerank + Louvain functional pathway grouping | SpatialData_3.0 | Fig 4g, ExtData 5g |
+| `04_plaque_DEG` | Leiden clustering of plaque niches, Wilcoxon DEG, plaque area (µm²) LME, plaque morphology per niche | SpatialData_3.0 | Fig 4b–d, ExtData 5a–c, 5f |
+| `05_pseudobulk` | Pseudobulk DESeq2 (treated vs control per niche) | SpatialData_3.0 | Fig 4f, ExtData 5g |
+| `06_plaque_GSEA` | GSEA prerank + Louvain functional pathway grouping | SpatialData_3.0 | Fig 4g, ExtData 5h |
 | `07_cell2location` | Cell2location deconvolution + microglia abundance LME | SpatialData_3.0 | Fig 4e, ExtData 5d–e |
 | `08_banksy_region_annotation` | BANKSY spatial domain detection on 16 µm bins | SpatialData_3.0 | — |
 | `09_banksy_to_region` | Map BANKSY domains to anatomical brain regions, transfer to plaque data | sopa_pynb | — |
-| `10_plaque_DEG_harmony` | Harmony batch correction by brain region, re-clustering | sopa_pynb | ExtData 5h–j |
-| `11_pseudobulk_harmony` | Pseudobulk DESeq2 on Harmony-corrected clusters | sopa_pynb | ExtData 5k |
+| `10_plaque_DEG_harmony` | Harmony batch correction by brain region, re-clustering | sopa_pynb | ExtData 5i–k |
+| `11_pseudobulk_harmony` | Pseudobulk DESeq2 on Harmony-corrected clusters | sopa_pynb | ExtData 5l |
+
+**Notes**
+
+- `notebooks/plaque_morphology.py` is a helper module imported by `04_plaque_DEG` (ExtData 5f). It re-segments the plaques without the 15 µm expansion and computes shape descriptors; it does not need to be run directly.
+- The plaque tables store polygon area in image pixels². Notebooks 04 and 07 convert it to µm² using the per-sample pixel size (2 µm divided by the side length of a 2 µm bin polygon, in pixels). The original value is kept as `area_px2`; figures and statistics use `area_um2`, the area of the 15 µm-expanded plaque region.
 
 ## Environments
 
