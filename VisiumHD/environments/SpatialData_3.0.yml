@@ -168,17 +168,22 @@ dependencies:
     - gseapy==1.1.8
     - matplotlib-venn==1.1.2
     - mygene==3.2.2
+    - pyarrow==19.0.1
     - pybiomart==0.2.0
     - pydeseq2==0.5.0
     - pygam==0.10.1
     - pyreadr==0.5.6
     - sc-signature==1.0.0
     - scib-metrics==0.6.0
+    - scikit-image==0.25.2
     - scikit-misc==0.5.2
+    - seaborn==0.13.2
+    - shapely==2.0.7
     - spatialdata==0.5.0
     - spatialdata-io==0.3.0
     - spatialdata-plot==0.2.12
     - squidpy==1.6.5
     - statannotations==0.7.2
+    - statsmodels==0.14.4
 
 prefix: "/gpfs/scratchfs01/site/u/pestib/conda/envs/SpatialData_3.0"
