@@ -1,4 +1,4 @@
-# Spatial Transcriptomics Reveals TREM2-Targeted Therapy Modulates Plaque Microenvironments in Alzheimer's Disease Mouse Models
+# Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation
 
 <!-- TODO: Update title to match final manuscript title -->
 
