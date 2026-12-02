@@ -40,9 +40,12 @@ The notebooks require the following inputs not included in this repository:
 
 | Input | Used by | Description |
 |---|---|---|
-| Raw Visium AnnData (`V43*.h5ad`, 15 files) | NB 01, 04 | SpaceRanger output per sample |
+| Raw Visium AnnData (`V43*.h5ad`, 15 files) | NB 01, 04 | Per-sample AnnData (Zenodo, `visium_treatment_effect_inputs.tar`) |
 | PS2APP scRNA-seq (GSE181786) | NB 04 | Single-cell reference for cell2location deconvolution |
-| VisiumHD DEG table (PS-24479) | NB 05 | Upregulated gene list from the VisiumHD treatment comparison |
+| VisiumHD DEG table | NB 05 | `bulk_cluster1_treatment_vs_control.csv`, produced by VisiumHD notebook 05 |
+
+- **Inputs and analysed objects:** Zenodo ([10.5281/zenodo.24740959](https://doi.org/10.5281/zenodo.24740959)): `visium_treatment_effect_inputs.tar` (raw AnnData) and `visium_treatment_effect_analysed.tar` (`Anndata_all` and cell2location `sp.h5ad`, to start at notebook 02).
+- **Sequencing data, Space Ranger outputs and IF microscope images:** [GSE356693](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE356693) at NCBI GEO.
 
 IF-derived plaque area measurements are included in `Data/IF_plaque/`. Paths in the notebooks reference the original analysis directory and should be updated to match your local setup.
 

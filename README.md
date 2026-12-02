@@ -1,17 +1,13 @@
 # Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation
 
-<!-- TODO: Update title to match final manuscript title -->
-
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)]()
-<!-- TODO: Replace with Zenodo DOI badge once deposited -->
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24740959.svg)](https://doi.org/10.5281/zenodo.24740959)
 
 This repository contains the analysis code accompanying:
 
-> **[Manuscript title]**
-> [Author list]
-> *Nature Neuroscience* (2026). DOI: [pending]
+> **Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation**
+> Benedek Pesti, Roberta Lauria, Nadine Kumpesa, Solveig Badillo, Sabrina Kehm, Nicolas Giroud, Marion Richardson, Annie Girardeau, Verena Doblmayr, Livia Takacs, Christophe Schweitzer, Eva Mracsko, Jens Niewoehner, Sven Rottenberg, Marc Sultan, Alma Andersson, Markus Britschgi, Kerstin Hahn, Alberto Valdeolivas
 
-<!-- TODO: Update citation when published -->
+Citation details will be added upon publication.
 
 ## Overview
 
@@ -31,15 +27,34 @@ Each module has its own README with a detailed pipeline description, figure mapp
 
 ## Data Availability
 
-### Raw data (Zenodo)
+### Sequencing data and platform outputs (NCBI GEO)
 
-Raw and processed spatial transcriptomics data are deposited on Zenodo:
+FASTQ files, Space Ranger / Xenium Onboard Analysis outputs and microscope images are deposited at NCBI GEO:
 
-> **Zenodo DOI:** [pending — update before publication]
+| Dataset | GEO accession | Contents |
+|---|---|---|
+| Visium, untreated mouse model | [GSE356309](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE356309) | FASTQs, filtered count matrices, spatial files |
+| Visium, treatment effect | [GSE356693](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE356693) | FASTQs, filtered count matrices, spatial files, IF microscope images |
+| Visium HD | [GSE356751](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE356751) | FASTQs, 2 µm count matrices, spatial files, IF microscope images |
+| Xenium | [GSE356645](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE356645) | Transcripts, morphology images, cell matrices and segmentation |
 
-This includes SpaceRanger outputs, IF images, SpatialData zarr archives, and cell2location model outputs.
+GEO records are private until their public release date.
 
-<!-- TODO: Add Zenodo DOI and update link -->
+### Analysis inputs and analysed objects (Zenodo)
+
+AnnData and SpatialData objects needed to run the notebooks, and the fully analysed objects, are deposited on Zenodo ([10.5281/zenodo.24740959](https://doi.org/10.5281/zenodo.24740959)). The files are under embargo until the embargo date shown on the record. The folder layout inside each archive matches the module folders of this repository.
+
+| Archive | Contents |
+|---|---|
+| `visium_mouse_model_inputs.tar` | 4 spot-selected Visium AnnData files (input of Visium-mouse-model notebook 01) |
+| `visium_mouse_model_analysed.tar` | analysed object `with_plaque.h5ad` |
+| `visium_treatment_effect_inputs.tar` | 15 raw Visium AnnData files (input of Visium-treatment-effect notebooks 01, 04) |
+| `visium_treatment_effect_analysed.tar` | analysed object `Anndata_all` and cell2location result `sp.h5ad` |
+| `visium_hd_analysed.tar` | analysed objects `Plaque_all_samples.zarr` and `all_samples_15um_harmony_nichedata.h5ad` |
+| `xenium_proseg_inputs.tar` | 5 Proseg-segmented SpatialData stores (input of Xenium notebooks 01, 04) |
+| `xenium_analysed.tar` | 5 annotated SpatialData stores |
+
+The morphology image was removed from the Xenium stores to reduce size; it is available from GEO.
 
 ### Public reference datasets
 
@@ -62,7 +77,7 @@ Small input files are included in each module's `Data/` directory:
 ### Prerequisites
 
 - Conda or Mamba (for environment management)
-- Raw data downloaded from Zenodo (see above)
+- Input data downloaded from GEO and Zenodo (see Data Availability above)
 - Public reference datasets downloaded (see above)
 
 ### Setup
@@ -76,7 +91,7 @@ conda activate spatialdata_3.0
 
 ### Running the notebooks
 
-1. Update the `RAW_DATA_DIR` path in each notebook's configuration cell to point to your local copy of the Zenodo data
+1. Update the `RAW_DATA_DIR` path in each notebook's configuration cell to point to your local copy of the input data
 2. Run notebooks **in numerical order** within each module (later notebooks depend on earlier outputs)
 3. Cross-module dependencies: VisiumHD must be run before Visium-treatment-effect notebook 05 and Xenium notebooks 03, 06, 07
 
@@ -101,16 +116,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Citation
 
-If you use this code, please cite:
-
-```bibtex
-@article{pesti2026trem2spatial,
-  title   = {TODO: manuscript title},
-  author  = {TODO: author list},
-  journal = {Nature Neuroscience},
-  year    = {2026},
-  doi     = {TODO}
-}
-```
-
-<!-- TODO: Update BibTeX entry when published -->
+If you use this code or data, please cite the accompanying manuscript (citation details will be added upon publication) and the Zenodo data record: https://doi.org/10.5281/zenodo.24740959

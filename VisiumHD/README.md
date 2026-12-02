@@ -8,11 +8,13 @@ The following data must be available to run the pipeline from scratch:
 
 | Input | Description |
 |---|---|
-| Space Ranger outputs | 10x Visium HD Space Ranger output directories (2 µm bins) for 4 samples |
-| IF full-resolution images | Immunofluorescence TIFF images for plaque detection |
+| Space Ranger outputs | 10x Visium HD Space Ranger output directories (2 µm bins) for 4 samples (NCBI GEO) |
+| IF full-resolution images | Immunofluorescence TIFF images for plaque detection (NCBI GEO, microscope images) |
 | `gene_enblID.txt` | ENSEMBL-to-gene-name mapping (78,299 mouse genes) |
 | `sc_reference/` | Allen Brain Cell Atlas single-cell RNA-seq reference (chunked h5ad + metadata.csv) |
 | `Banksy_py/` | BANKSY spatial domain detection package (https://github.com/prabhakarlab/Banksy_py) |
+
+**Data availability.** Sequencing data, Space Ranger outputs and IF microscope images: [GSE356751](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE356751) at NCBI GEO. The GEO files are named `<sample>_<file>`; notebook 01 expects the standard Space Ranger folder layout (`spaceRanger_data/<sample>/`) and `IF_fullres/<sample>.tif`, so the files need to be arranged accordingly. Analysed objects (`Plaque_all_samples.zarr`, `all_samples_15um_harmony_nichedata.h5ad`): `visium_hd_analysed.tar` on Zenodo ([10.5281/zenodo.24740959](https://doi.org/10.5281/zenodo.24740959)).
 
 ## Notebook Pipeline
 

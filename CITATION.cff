@@ -1,22 +1,52 @@
-# TODO: Update all fields when manuscript is published
+# Citation details will be updated when the manuscript is published
 cff-version: 1.2.0
-title: "Spatial Transcriptomics Reveals TREM2-Targeted Therapy Modulates Plaque Microenvironments in Alzheimer's Disease Mouse Models"
-message: "If you use this code, please cite the accompanying publication."
+title: "Code for: Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation"
+message: "If you use this code, please cite the accompanying manuscript and the Zenodo data record (https://doi.org/10.5281/zenodo.24740959)."
 type: software
 license: MIT
 authors:
   - family-names: Pesti
     given-names: Benedek
-    # TODO: Add ORCID
     # orcid: "https://orcid.org/0000-0000-0000-0000"
-  # TODO: Add remaining authors
 preferred-citation:
-  type: article
-  title: "TODO: manuscript title"
+  type: unpublished
+  title: "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation"
   authors:
     - family-names: Pesti
       given-names: Benedek
-    # TODO: Add remaining authors
-  journal: "Nature Neuroscience"
-  year: 2026
-  # doi: "TODO"
+    - family-names: Lauria
+      given-names: Roberta
+    - family-names: Kumpesa
+      given-names: Nadine
+    - family-names: Badillo
+      given-names: Solveig
+    - family-names: Kehm
+      given-names: Sabrina
+    - family-names: Giroud
+      given-names: Nicolas
+    - family-names: Richardson
+      given-names: Marion
+    - family-names: Girardeau
+      given-names: Annie
+    - family-names: Doblmayr
+      given-names: Verena
+    - family-names: Takacs
+      given-names: Livia
+    - family-names: Schweitzer
+      given-names: Christophe
+    - family-names: Mracsko
+      given-names: Eva
+    - family-names: Niewoehner
+      given-names: Jens
+    - family-names: Rottenberg
+      given-names: Sven
+    - family-names: Sultan
+      given-names: Marc
+    - family-names: Andersson
+      given-names: Alma
+    - family-names: Britschgi
+      given-names: Markus
+    - family-names: Hahn
+      given-names: Kerstin
+    - family-names: Valdeolivas
+      given-names: Alberto
