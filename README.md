@@ -1,6 +1,6 @@
 # Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation
 
-[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24740959.svg)](https://doi.org/10.5281/zenodo.24740959)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24740958.svg)](https://doi.org/10.5281/zenodo.24740958)
 
 This repository contains the analysis code accompanying:
 
@@ -42,7 +42,7 @@ GEO records are private until their public release date.
 
 ### Analysis inputs and analysed objects (Zenodo)
 
-AnnData and SpatialData objects needed to run the notebooks, and the fully analysed objects, are deposited on Zenodo ([10.5281/zenodo.24740959](https://doi.org/10.5281/zenodo.24740959)). The files are under embargo until the embargo date shown on the record. The folder layout inside each archive matches the module folders of this repository.
+AnnData and SpatialData objects needed to run the notebooks, and the fully analysed objects, are deposited on Zenodo ([10.5281/zenodo.24740958](https://doi.org/10.5281/zenodo.24740958)). The files are under embargo until the embargo date shown on the record. The folder layout inside each archive matches the module folders of this repository.
 
 | Archive | Contents |
 |---|---|
@@ -53,6 +53,7 @@ AnnData and SpatialData objects needed to run the notebooks, and the fully analy
 | `visium_hd_analysed.tar` | analysed objects `Plaque_all_samples.zarr` and `all_samples_15um_harmony_nichedata.h5ad` |
 | `xenium_proseg_inputs.tar` | 5 Proseg-segmented SpatialData stores (input of Xenium notebooks 01, 04) |
 | `xenium_analysed.tar` | 5 annotated SpatialData stores |
+| `CD3_Moab2_<animal>_<scan>.er.qptiff` (5 files) | full-slide CD3/Moab2 immunofluorescence scans of the Xenium animals (input of `Xenium/notebooks/make_crop16_IF.py` for notebook 05) |
 
 The morphology image was removed from the Xenium stores to reduce size; it is available from GEO.
 
@@ -70,7 +71,7 @@ Small input files are included in each module's `Data/` directory:
 - **Visium-mouse-model:** sample metadata, IF-derived plaque areas (4 samples)
 - **Visium-treatment-effect:** IF-derived plaque areas (15 samples)
 - **VisiumHD:** Ensembl gene ID mapping
-- **Xenium:** IF image, alignment matrix, cell type colour palette
+- **Xenium:** IF-to-Xenium alignment matrices, cell type colour palette
 
 ## Reproducing the Analysis
 
@@ -93,7 +94,7 @@ conda activate spatialdata_3.0
 
 1. Update the `RAW_DATA_DIR` path in each notebook's configuration cell to point to your local copy of the input data
 2. Run notebooks **in numerical order** within each module (later notebooks depend on earlier outputs)
-3. Cross-module dependencies: VisiumHD must be run before Visium-treatment-effect notebook 05 and Xenium notebooks 03, 06, 07
+3. Cross-module dependencies: VisiumHD must be run before Visium-treatment-effect notebook 05 and Xenium notebooks 06, 07 (Xenium notebook 03 calls the interferon-responsive states from published signatures and does not depend on VisiumHD)
 
 ### Output
 
@@ -116,4 +117,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Citation
 
-If you use this code or data, please cite the accompanying manuscript (citation details will be added upon publication) and the Zenodo data record: https://doi.org/10.5281/zenodo.24740959
+If you use this code or data, please cite the accompanying manuscript (citation details will be added upon publication) and the Zenodo data record: https://doi.org/10.5281/zenodo.24740958

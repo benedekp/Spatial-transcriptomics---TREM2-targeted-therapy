@@ -1,7 +1,7 @@
 # Citation details will be updated when the manuscript is published
 cff-version: 1.2.0
 title: "Code for: Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation"
-message: "If you use this code, please cite the accompanying manuscript and the Zenodo data record (https://doi.org/10.5281/zenodo.24740959)."
+message: "If you use this code, please cite the accompanying manuscript and the Zenodo data record (https://doi.org/10.5281/zenodo.24740958)."
 type: software
 license: MIT
 authors:

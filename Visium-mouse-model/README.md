@@ -44,7 +44,7 @@ Visium-mouse-model/
 
 The notebooks require Napari-filtered Visium AnnData files (h5ad) as starting input for notebook 01.
 
-- **Inputs:** `visium_mouse_model_inputs.tar` on Zenodo ([10.5281/zenodo.24740959](https://doi.org/10.5281/zenodo.24740959)). Extract it so that `Anndata/Spotselect/` sits inside the directory set as `RAW_DATA_DIR` in the notebooks.
+- **Inputs:** `visium_mouse_model_inputs.tar` on Zenodo ([10.5281/zenodo.24740958](https://doi.org/10.5281/zenodo.24740958)). Extract it so that `Anndata/Spotselect/` sits inside the directory set as `RAW_DATA_DIR` in the notebooks.
 - **Analysed object:** `visium_mouse_model_analysed.tar` contains `with_plaque.h5ad` (output of notebook 05); place it in `output/intermediate/` to start at notebook 06.
 - **Sequencing data and Space Ranger outputs:** [GSE356309](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE356309) at NCBI GEO.
 
