@@ -268,4 +268,3 @@ dependencies:
     - sopa==2.2.1
     - squidpy==1.7.0
 
-prefix: "/gpfs/scratchfs01/site/u/pestib/conda/envs/sopa_pynb"
