@@ -181,4 +181,3 @@ dependencies:
     - squidpy==1.6.5
     - statannotations==0.7.2
 
-prefix: "/gpfs/scratchfs01/site/u/pestib/conda/envs/SpatialData_3.0"

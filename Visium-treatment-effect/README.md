@@ -34,6 +34,17 @@ Visium-treatment-effect/
 | 04 | Cell2location deconvolution (PS2APP scRNA-seq reference, GSE181786) | Fig 3e; ExtData 3f, 4 |
 | 05 | VisiumHD-derived upregulated signature scoring, effect size analysis | Fig 4h; ExtData 6 |
 
+### Run order
+
+Run the notebooks in numerical order (01 → 05):
+
+- `01` writes `output/anndata/Anndata_all`, which `02`, `04` and `05` read.
+- `02` writes the pseudobulk DE tables to `output/csv/`; `03` (GSEA) reads them.
+- `04` writes the cell2location results to `output/cell2loc/` (`reference_signatures/`, `cell2location_map/sp.h5ad`).
+- `05` also reads the VisiumHD pseudobulk table `VisiumHD/output/Pseudobulk_DEGs/bulk_cluster1_treatment_vs_control.csv`, so **VisiumHD notebook 05 must be run before Visium-treatment-effect notebook 05**.
+
+Notebooks 02 and 05 read the IF plaque-area tables in `Data/IF_plaque/`. To skip the early steps, start from the deposited `Anndata_all` and `sp.h5ad` (see below).
+
 ## External data dependencies
 
 The notebooks require the following inputs not included in this repository:
@@ -56,5 +67,7 @@ conda env create -f environment.yml
 conda activate SpatialData_3.0
 python -m ipykernel install --user --name SpatialData_3.0 --display-name "SpatialData_3.0"
 ```
+
+The environment files are exports from the Linux x86-64 system on which the analysis was run (exact package builds). They are intended for Linux x86-64; on other platforms, install the packages listed in them at the stated versions.
 
 All notebooks use the `SpatialData_3.0` kernel. Key packages: Scanpy 1.11.0, pyDESeq2 0.5.0, GSEApy 1.1.8, cell2location 0.1.4, scib-metrics 0.6.0. All stochastic operations use `seed=42`.
