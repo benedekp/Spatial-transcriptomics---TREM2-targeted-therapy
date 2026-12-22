@@ -50,6 +50,7 @@ AnnData and SpatialData objects needed to run the notebooks, and the fully analy
 | `visium_mouse_model_analysed.tar` | analysed object `with_plaque.h5ad` |
 | `visium_treatment_effect_inputs.tar` | 15 raw Visium AnnData files (input of Visium-treatment-effect notebooks 01, 04) |
 | `visium_treatment_effect_analysed.tar` | analysed object `Anndata_all` and cell2location result `sp.h5ad` |
+| `visium_hd_plaque_binned.tar` | 4 plaque-binned SpatialData stores `<sample>_Plaque_binned.zarr` (input of VisiumHD notebook 04; Plaque_15um table, plaque polygons and images) |
 | `visium_hd_analysed.tar` | analysed objects `Plaque_all_samples.zarr` and `all_samples_15um_harmony_nichedata.h5ad` |
 | `xenium_proseg_inputs.tar` | 5 Proseg-segmented SpatialData stores (input of Xenium notebooks 01, 04) |
 | `xenium_analysed.tar` | 5 annotated SpatialData stores |
@@ -87,14 +88,15 @@ Each module includes a conda environment file. For example:
 
 ```bash
 conda env create -f Visium-mouse-model/environment.yml
-conda activate spatialdata_3.0
+conda activate SpatialData_3.0
 ```
 
 ### Running the notebooks
 
 1. Update the `RAW_DATA_DIR` path in each notebook's configuration cell to point to your local copy of the input data
 2. Run notebooks **in numerical order** within each module (later notebooks depend on earlier outputs)
-3. Cross-module dependencies: VisiumHD must be run before Visium-treatment-effect notebook 05 and Xenium notebooks 06, 07 (Xenium notebook 03 calls the interferon-responsive states from published signatures and does not depend on VisiumHD)
+3. Each module README has a **Run order** section that lists which output each notebook reads from the previous one
+4. Cross-module dependencies: VisiumHD must be run before Visium-treatment-effect notebook 05 and Xenium notebooks 06, 07 (Xenium notebook 03 calls the interferon-responsive states from published signatures and does not depend on VisiumHD)
 
 ### Output
 
