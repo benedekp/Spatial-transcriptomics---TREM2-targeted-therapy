@@ -40,6 +40,14 @@ Visium-mouse-model/
 | 07 | GSEA, functional pathway grouping | Fig 2h; ExtData 2g |
 | 08 | PIG signature robustness (subsampling, ≥90% recovery filter), overlap with published PIG lists, LOOCV | Fig 2g; ExtData 2f |
 
+### Run order
+
+Run the notebooks in numerical order (01 → 08); each one reads the output of the previous step from `output/`:
+
+`01` → `output/intermediate/filtered_<sample>.h5ad` → `02` → `normalized_hvg.h5ad` → `03` → `clustered.h5ad` → `04` → `annotated.h5ad` → `05` → `with_plaque.h5ad` → `06` → `output/results/bulk_untreated_3_{max,mean,min}_vs_Noplaque.csv`.
+
+Notebook 07 (GSEA) reads the `max` table from `06`; notebook 08 (PIG robustness) reads `with_plaque.h5ad` and the same `max` table. Notebook 05 also reads the IF plaque-area tables in `Data/IF_plaque/`. The sheets of Supplementary Table 2 are the tables written to `output/results/` (DE tables of `06`, GSEA tables of `07`, `PIG_robustness.csv` of `08`). This module does not depend on the other modules. To skip the early steps, start from the deposited `with_plaque.h5ad` (see below).
+
 ## External data dependencies
 
 The notebooks require Napari-filtered Visium AnnData files (h5ad) as starting input for notebook 01.
@@ -54,8 +62,8 @@ Paths in the notebooks should be updated to match your local setup.
 
 ```bash
 conda env create -f environment.yml
-conda activate spatialdata_3.0
-python -m ipykernel install --user --name spatialdata_3.0 --display-name "SpatialData_3.0"
+conda activate SpatialData_3.0
+python -m ipykernel install --user --name SpatialData_3.0 --display-name "SpatialData_3.0"
 ```
 
-All notebooks use the `spatialdata_3.0` kernel. Key packages: Scanpy 1.11.0, pyDESeq2, GSEApy ≥1.1.0, NetworkX 3.4.2. All stochastic operations use `seed=42`.
+All notebooks use the `SpatialData_3.0` kernel. Key packages: Scanpy 1.11.0, pyDESeq2 0.5.0, GSEApy 1.1.8, NetworkX 3.4.2. All stochastic operations use `seed=42`.
