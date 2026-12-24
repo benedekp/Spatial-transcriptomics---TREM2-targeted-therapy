@@ -1,5 +1,6 @@
 # Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation
 
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25606673.svg)](https://doi.org/10.5281/zenodo.25606673)
 [![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24740958.svg)](https://doi.org/10.5281/zenodo.24740958)
 
 This repository contains the analysis code accompanying:
