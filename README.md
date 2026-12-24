@@ -120,4 +120,10 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Citation
 
-If you use this code or data, please cite the accompanying manuscript (citation details will be added upon publication) and the Zenodo data record: https://doi.org/10.5281/zenodo.24740958
+If you use the analysis code in this repository, please cite the accompanying manuscript (citation details will be added upon publication) and the archived code release:
+
+Code (v1.0.0): https://doi.org/10.5281/zenodo.25606673
+
+If you use the analysis-ready datasets, please also cite the corresponding Zenodo data record:
+
+Data: https://doi.org/10.5281/zenodo.24740958
